@@ -1,0 +1,6 @@
+Strategy,Prompt_Key,Claim_Type_Acc_%,Urgency_Acc_%,Injury_Recall_%,JSON_Valid_%,Run_Agreement_%,Mean_Tokens,Mean_Latency_ms
+Zero-Shot,zero_shot,91.67,60.0,100.0,100.0,100.0,326.7,2338.3
+Few-Shot (k=3),few_shot_k3,100.0,80.0,0.0,100.0,100.0,714.9,2378.1
+Few-Shot (k=5),few_shot_k5,98.33,100.0,100.0,100.0,100.0,950.2,2489.1
+Few-Shot (k=8),few_shot_k8,100.0,100.0,100.0,100.0,100.0,1311.1,2615.3
+Chain-of-Thought,cot,98.33,61.67,100.0,100.0,100.0,365.5,2493.8

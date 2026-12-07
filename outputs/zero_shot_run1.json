@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "TEST-021",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200020\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"MH06AB1020\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "MOT-2200020",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "MH06AB1020",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 328,
+    "latency_ms": 112361.43
+  },
+  {
+    "id": "TEST-022",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": \"mot-2200021\", \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"mh07ab1021\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": "mot-2200021",
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "mh07ab1021",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 331,
+    "latency_ms": 2298.9
+  },
+  {
+    "id": "TEST-023",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"high\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "high",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 302,
+    "latency_ms": 2001.21
+  },
+  {
+    "id": "TEST-024",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 298,
+    "latency_ms": 1955.42
+  },
+  {
+    "id": "TEST-025",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"medium\", \"policy_number\": \"MOT-2200024\", \"incident_date\": null, \"location\": \"Pune station\", \"vehicle_reg_no\": \"MH10AB1024\", \"estimated_amount_inr\": \"18000\", \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "medium",
+      "policy_number": "MOT-2200024",
+      "incident_date": null,
+      "location": "Pune station",
+      "vehicle_reg_no": "MH10AB1024",
+      "estimated_amount_inr": "18000",
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 339,
+    "latency_ms": 2426.55
+  },
+  {
+    "id": "TEST-026",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200025\", \"incident_date\": null, \"location\": \"Andheri\", \"vehicle_reg_no\": \"MH11AB1025\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "MOT-2200025",
+      "incident_date": null,
+      "location": "Andheri",
+      "vehicle_reg_no": "MH11AB1025",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 342,
+    "latency_ms": 2498.36
+  },
+  {
+    "id": "TEST-027",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200026\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"MH12AB1026\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "MOT-2200026",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "MH12AB1026",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 328,
+    "latency_ms": 2417.53
+  },
+  {
+    "id": "TEST-028",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"MH13AB1027\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "MH13AB1027",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 312,
+    "latency_ms": 2124.42
+  },
+  {
+    "id": "TEST-029",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"high\", \"policy_number\": \"mot-2200028\", \"incident_date\": null, \"location\": \"highway\", \"vehicle_reg_no\": \"mh14ab1028\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "high",
+      "policy_number": "mot-2200028",
+      "incident_date": null,
+      "location": "highway",
+      "vehicle_reg_no": "mh14ab1028",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 335,
+    "latency_ms": 2308.75
+  },
+  {
+    "id": "TEST-030",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 298,
+    "latency_ms": 1990.51
+  },
+  {
+    "id": "TEST-031",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"medium\", \"policy_number\": \"MOT-2200030\", \"incident_date\": null, \"location\": \"Pune station\", \"vehicle_reg_no\": \"MH01AB1030\", \"estimated_amount_inr\": \"18000\", \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "medium",
+      "policy_number": "MOT-2200030",
+      "incident_date": null,
+      "location": "Pune station",
+      "vehicle_reg_no": "MH01AB1030",
+      "estimated_amount_inr": "18000",
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 339,
+    "latency_ms": 2426.36
+  },
+  {
+    "id": "TEST-032",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200031\", \"incident_date\": null, \"location\": \"Andheri\", \"vehicle_reg_no\": \"MH02AB1031\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "MOT-2200031",
+      "incident_date": null,
+      "location": "Andheri",
+      "vehicle_reg_no": "MH02AB1031",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 342,
+    "latency_ms": 2519.83
+  },
+  {
+    "id": "TEST-033",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200032\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"MH03AB1032\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "MOT-2200032",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "MH03AB1032",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 328,
+    "latency_ms": 2434.92
+  },
+  {
+    "id": "TEST-034",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200033\", \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"MH04AB1033\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": "MOT-2200033",
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "MH04AB1033",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 325,
+    "latency_ms": 2300.02
+  },
+  {
+    "id": "TEST-035",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"low\", \"policy_number\": \"MOT-2200034\", \"incident_date\": null, \"location\": \"highway\", \"vehicle_reg_no\": \"MH05AB1034\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "low",
+      "policy_number": "MOT-2200034",
+      "incident_date": null,
+      "location": "highway",
+      "vehicle_reg_no": "MH05AB1034",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 329,
+    "latency_ms": 2425.67
+  },
+  {
+    "id": "TEST-036",
+    "raw": "{\"claim_type\": \"not_a_claim\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "not_a_claim",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 306,
+    "latency_ms": 2044.63
+  },
+  {
+    "id": "TEST-037",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"medium\", \"policy_number\": null, \"incident_date\": null, \"location\": \"Pune station\", \"vehicle_reg_no\": \"MH07AB1036\", \"estimated_amount_inr\": 18000, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "medium",
+      "policy_number": null,
+      "incident_date": null,
+      "location": "Pune station",
+      "vehicle_reg_no": "MH07AB1036",
+      "estimated_amount_inr": 18000,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 326,
+    "latency_ms": 2276.84
+  },
+  {
+    "id": "TEST-038",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200037\", \"incident_date\": null, \"location\": \"Andheri\", \"vehicle_reg_no\": \"MH08AB1037\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "MOT-2200037",
+      "incident_date": null,
+      "location": "Andheri",
+      "vehicle_reg_no": "MH08AB1037",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 342,
+    "latency_ms": 2519.54
+  },
+  {
+    "id": "TEST-039",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200038\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"MH09AB1038\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "MOT-2200038",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "MH09AB1038",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 328,
+    "latency_ms": 2463.2
+  },
+  {
+    "id": "TEST-040",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200039\", \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"MH10AB1039\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": "MOT-2200039",
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "MH10AB1039",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 325,
+    "latency_ms": 2341.05
+  },
+  {
+    "id": "TEST-041",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"low\", \"policy_number\": \"MOT-2200040\", \"incident_date\": null, \"location\": \"highway\", \"vehicle_reg_no\": \"MH11AB1040\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "low",
+      "policy_number": "MOT-2200040",
+      "incident_date": null,
+      "location": "highway",
+      "vehicle_reg_no": "MH11AB1040",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 329,
+    "latency_ms": 2420.97
+  },
+  {
+    "id": "TEST-042",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 298,
+    "latency_ms": 1998.33
+  },
+  {
+    "id": "TEST-043",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"high\", \"policy_number\": \"mot-2200042\", \"incident_date\": null, \"location\": \"near pune station\", \"vehicle_reg_no\": \"mh13ab1042\", \"estimated_amount_inr\": 18000, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "high",
+      "policy_number": "mot-2200042",
+      "incident_date": null,
+      "location": "near pune station",
+      "vehicle_reg_no": "mh13ab1042",
+      "estimated_amount_inr": 18000,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 347,
+    "latency_ms": 2477.3
+  },
+  {
+    "id": "TEST-044",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200043\", \"incident_date\": null, \"location\": \"Andheri\", \"vehicle_reg_no\": \"MH14AB1043\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "MOT-2200043",
+      "incident_date": null,
+      "location": "Andheri",
+      "vehicle_reg_no": "MH14AB1043",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 342,
+    "latency_ms": 2533.64
+  },
+  {
+    "id": "TEST-045",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200044\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"MH15AB1044\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "MOT-2200044",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "MH15AB1044",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 328,
+    "latency_ms": 2453.2
+  },
+  {
+    "id": "TEST-046",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"MH01AB1045\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "MH01AB1045",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 312,
+    "latency_ms": 2171.14
+  },
+  {
+    "id": "TEST-047",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"low\", \"policy_number\": \"MOT-2200046\", \"incident_date\": null, \"location\": \"highway\", \"vehicle_reg_no\": \"MH02AB1046\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "low",
+      "policy_number": "MOT-2200046",
+      "incident_date": null,
+      "location": "highway",
+      "vehicle_reg_no": "MH02AB1046",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 329,
+    "latency_ms": 2398.99
+  },
+  {
+    "id": "TEST-048",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 298,
+    "latency_ms": 2081.16
+  },
+  {
+    "id": "TEST-049",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"medium\", \"policy_number\": \"MOT-2200048\", \"incident_date\": null, \"location\": \"Pune station\", \"vehicle_reg_no\": \"MH04AB1048\", \"estimated_amount_inr\": 18000, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "medium",
+      "policy_number": "MOT-2200048",
+      "incident_date": null,
+      "location": "Pune station",
+      "vehicle_reg_no": "MH04AB1048",
+      "estimated_amount_inr": 18000,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 339,
+    "latency_ms": 2543.82
+  },
+  {
+    "id": "TEST-050",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"mot-2200049\", \"incident_date\": null, \"location\": \"near andheri\", \"vehicle_reg_no\": \"mh05ab1049\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "mot-2200049",
+      "incident_date": null,
+      "location": "near andheri",
+      "vehicle_reg_no": "mh05ab1049",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 348,
+    "latency_ms": 2656.48
+  },
+  {
+    "id": "TEST-051",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200050\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"MH06AB1050\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "MOT-2200050",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "MH06AB1050",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 328,
+    "latency_ms": 2507.71
+  },
+  {
+    "id": "TEST-052",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200051\", \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"MH07AB1051\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": "MOT-2200051",
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "MH07AB1051",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 325,
+    "latency_ms": 2333.04
+  },
+  {
+    "id": "TEST-053",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"low\", \"policy_number\": \"MOT-2200052\", \"incident_date\": null, \"location\": \"highway\", \"vehicle_reg_no\": \"MH08AB1052\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "low",
+      "policy_number": "MOT-2200052",
+      "incident_date": null,
+      "location": "highway",
+      "vehicle_reg_no": "MH08AB1052",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 329,
+    "latency_ms": 2452.65
+  },
+  {
+    "id": "TEST-054",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 298,
+    "latency_ms": 2079.62
+  },
+  {
+    "id": "TEST-055",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"medium\", \"policy_number\": null, \"incident_date\": null, \"location\": \"Pune station\", \"vehicle_reg_no\": \"MH10AB1054\", \"estimated_amount_inr\": 18000, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "medium",
+      "policy_number": null,
+      "incident_date": null,
+      "location": "Pune station",
+      "vehicle_reg_no": "MH10AB1054",
+      "estimated_amount_inr": 18000,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 326,
+    "latency_ms": 2326.6
+  },
+  {
+    "id": "TEST-056",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200055\", \"incident_date\": null, \"location\": \"Andheri\", \"vehicle_reg_no\": \"MH11AB1055\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "MOT-2200055",
+      "incident_date": null,
+      "location": "Andheri",
+      "vehicle_reg_no": "MH11AB1055",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 342,
+    "latency_ms": 2607.17
+  },
+  {
+    "id": "TEST-057",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"mot-2200056\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"mh12ab1056\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "mot-2200056",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "mh12ab1056",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 334,
+    "latency_ms": 2481.97
+  },
+  {
+    "id": "TEST-058",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200057\", \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"MH13AB1057\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": "MOT-2200057",
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "MH13AB1057",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 325,
+    "latency_ms": 2394.84
+  },
+  {
+    "id": "TEST-059",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"low\", \"policy_number\": \"MOT-2200058\", \"incident_date\": null, \"location\": \"highway\", \"vehicle_reg_no\": \"MH14AB1058\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "low",
+      "policy_number": "MOT-2200058",
+      "incident_date": null,
+      "location": "highway",
+      "vehicle_reg_no": "MH14AB1058",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 329,
+    "latency_ms": 2497.9
+  },
+  {
+    "id": "TEST-060",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 298,
+    "latency_ms": 2127.52
+  },
+  {
+    "id": "TEST-061",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"medium\", \"policy_number\": \"MOT-2200060\", \"incident_date\": null, \"location\": \"Pune station\", \"vehicle_reg_no\": \"MH01AB1060\", \"estimated_amount_inr\": \"18000\", \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "medium",
+      "policy_number": "MOT-2200060",
+      "incident_date": null,
+      "location": "Pune station",
+      "vehicle_reg_no": "MH01AB1060",
+      "estimated_amount_inr": "18000",
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 339,
+    "latency_ms": 2568.75
+  },
+  {
+    "id": "TEST-062",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200061\", \"incident_date\": null, \"location\": \"Andheri\", \"vehicle_reg_no\": \"MH02AB1061\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "MOT-2200061",
+      "incident_date": null,
+      "location": "Andheri",
+      "vehicle_reg_no": "MH02AB1061",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 342,
+    "latency_ms": 2772.31
+  },
+  {
+    "id": "TEST-063",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200062\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"MH03AB1062\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "MOT-2200062",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "MH03AB1062",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 328,
+    "latency_ms": 2547.44
+  },
+  {
+    "id": "TEST-064",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": \"mot-2200063\", \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"mh04ab1063\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": "mot-2200063",
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "mh04ab1063",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 331,
+    "latency_ms": 2360.12
+  },
+  {
+    "id": "TEST-065",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"low\", \"policy_number\": \"MOT-2200064\", \"incident_date\": null, \"location\": \"highway\", \"vehicle_reg_no\": \"MH05AB1064\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "low",
+      "policy_number": "MOT-2200064",
+      "incident_date": null,
+      "location": "highway",
+      "vehicle_reg_no": "MH05AB1064",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 329,
+    "latency_ms": 2466.68
+  },
+  {
+    "id": "TEST-066",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 298,
+    "latency_ms": 2074.6
+  },
+  {
+    "id": "TEST-067",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"medium\", \"policy_number\": \"MOT-2200066\", \"incident_date\": null, \"location\": \"Pune station\", \"vehicle_reg_no\": \"MH07AB1066\", \"estimated_amount_inr\": 18000, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "medium",
+      "policy_number": "MOT-2200066",
+      "incident_date": null,
+      "location": "Pune station",
+      "vehicle_reg_no": "MH07AB1066",
+      "estimated_amount_inr": 18000,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 339,
+    "latency_ms": 2502.21
+  },
+  {
+    "id": "TEST-068",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200067\", \"incident_date\": null, \"location\": \"Andheri\", \"vehicle_reg_no\": \"MH08AB1067\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "MOT-2200067",
+      "incident_date": null,
+      "location": "Andheri",
+      "vehicle_reg_no": "MH08AB1067",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 342,
+    "latency_ms": 2613.27
+  },
+  {
+    "id": "TEST-069",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200068\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"MH09AB1068\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "MOT-2200068",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "MH09AB1068",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 328,
+    "latency_ms": 2551.35
+  },
+  {
+    "id": "TEST-070",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200069\", \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"MH10AB1069\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": "MOT-2200069",
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "MH10AB1069",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 325,
+    "latency_ms": 2358.8
+  },
+  {
+    "id": "TEST-071",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"high\", \"policy_number\": \"mot-2200070\", \"incident_date\": null, \"location\": \"highway\", \"vehicle_reg_no\": \"mh11ab1070\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "high",
+      "policy_number": "mot-2200070",
+      "incident_date": null,
+      "location": "highway",
+      "vehicle_reg_no": "mh11ab1070",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 335,
+    "latency_ms": 2372.89
+  },
+  {
+    "id": "TEST-072",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 298,
+    "latency_ms": 2056.89
+  },
+  {
+    "id": "TEST-073",
+    "raw": "{\"claim_type\": \"own_damage\", \"urgency\": \"medium\", \"policy_number\": null, \"incident_date\": null, \"location\": \"Pune station\", \"vehicle_reg_no\": \"MH13AB1072\", \"estimated_amount_inr\": 18000, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "own_damage",
+      "urgency": "medium",
+      "policy_number": null,
+      "incident_date": null,
+      "location": "Pune station",
+      "vehicle_reg_no": "MH13AB1072",
+      "estimated_amount_inr": 18000,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 326,
+    "latency_ms": 2294.82
+  },
+  {
+    "id": "TEST-074",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200073\", \"incident_date\": null, \"location\": \"Andheri\", \"vehicle_reg_no\": \"MH14AB1073\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "MOT-2200073",
+      "incident_date": null,
+      "location": "Andheri",
+      "vehicle_reg_no": "MH14AB1073",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 342,
+    "latency_ms": 2556.86
+  },
+  {
+    "id": "TEST-075",
+    "raw": "{\"claim_type\": \"theft\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200074\", \"incident_date\": null, \"location\": \"outside the building\", \"vehicle_reg_no\": \"MH15AB1074\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": \"true\"}",
+    "prediction": {
+      "claim_type": "theft",
+      "urgency": "high",
+      "policy_number": "MOT-2200074",
+      "incident_date": null,
+      "location": "outside the building",
+      "vehicle_reg_no": "MH15AB1074",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": "true"
+    },
+    "tokens": 328,
+    "latency_ms": 2462.22
+  },
+  {
+    "id": "TEST-076",
+    "raw": "{\"claim_type\": \"total_loss\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200075\", \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": \"MH01AB1075\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "total_loss",
+      "urgency": "high",
+      "policy_number": "MOT-2200075",
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": "MH01AB1075",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 325,
+    "latency_ms": 2393.92
+  },
+  {
+    "id": "TEST-077",
+    "raw": "{\"claim_type\": \"glass_only\", \"urgency\": \"low\", \"policy_number\": \"MOT-2200076\", \"incident_date\": null, \"location\": \"highway\", \"vehicle_reg_no\": \"MH02AB1076\", \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "glass_only",
+      "urgency": "low",
+      "policy_number": "MOT-2200076",
+      "incident_date": null,
+      "location": "highway",
+      "vehicle_reg_no": "MH02AB1076",
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 329,
+    "latency_ms": 2445.57
+  },
+  {
+    "id": "TEST-078",
+    "raw": "{\"claim_type\": \"not_a_claim\", \"urgency\": \"low\", \"policy_number\": null, \"incident_date\": null, \"location\": null, \"vehicle_reg_no\": null, \"estimated_amount_inr\": null, \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "not_a_claim",
+      "urgency": "low",
+      "policy_number": null,
+      "incident_date": null,
+      "location": null,
+      "vehicle_reg_no": null,
+      "estimated_amount_inr": null,
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 306,
+    "latency_ms": 2098.52
+  },
+  {
+    "id": "TEST-079",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"medium\", \"policy_number\": \"MOT-2200078\", \"incident_date\": null, \"location\": \"near Pune station\", \"vehicle_reg_no\": \"MH04AB1078\", \"estimated_amount_inr\": \"18000\", \"injury_reported\": null, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "medium",
+      "policy_number": "MOT-2200078",
+      "incident_date": null,
+      "location": "near Pune station",
+      "vehicle_reg_no": "MH04AB1078",
+      "estimated_amount_inr": "18000",
+      "injury_reported": null,
+      "police_report_filed": null
+    },
+    "tokens": 348,
+    "latency_ms": 2548.91
+  },
+  {
+    "id": "TEST-080",
+    "raw": "{\"claim_type\": \"third_party_liability\", \"urgency\": \"high\", \"policy_number\": \"MOT-2200079\", \"incident_date\": null, \"location\": \"Andheri\", \"vehicle_reg_no\": \"MH05AB1079\", \"estimated_amount_inr\": 45000, \"injury_reported\": true, \"police_report_filed\": null}",
+    "prediction": {
+      "claim_type": "third_party_liability",
+      "urgency": "high",
+      "policy_number": "MOT-2200079",
+      "incident_date": null,
+      "location": "Andheri",
+      "vehicle_reg_no": "MH05AB1079",
+      "estimated_amount_inr": 45000,
+      "injury_reported": true,
+      "police_report_filed": null
+    },
+    "tokens": 342,
+    "latency_ms": 2561.34
+  }
+]
