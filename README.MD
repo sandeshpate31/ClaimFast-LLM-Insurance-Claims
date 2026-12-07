@@ -196,6 +196,25 @@ The demo video demonstrates the complete project workflow, including local LLM e
 #### Screenshot 10 –Final Execution Evidence
 ![Screenshot 10](Screenshots/10.png)
 
+#### Screenshot 11 –CLASSIFICATION ACCURACY 
+![Screenshot 10](Screenshots/fig1_classification_accuracy.png)
+
+#### Screenshot 12 –INJURY RECALL
+![Screenshot 10](Screenshots/fig2_injury_recall.png)
+
+#### Screenshot 13 –TOKENS LATENCY
+![Screenshot 10](Screenshots/fig3_tokens_latency.png)
+
+#### Screenshot 14 – ACCURANCY VS COST
+![Screenshot 10](Screenshots/fig4_accuracy_vs_cost.png)
+
+#### Screenshot 15 – CONFUSION MATRIX
+![Screenshot 10](Screenshots/fig5_confusion_matrix.png)
+
+#### Screenshot 16 –ERROR BREAKDOWN
+![Screenshot 10](Screenshots/fig6_error_breakdown.png)
+
+
 **Suggested demo sequence:**
 
 1. Introduce ClaimFast and show the project structure.

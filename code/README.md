@@ -230,6 +230,68 @@ Before submission, check that these items are complete:
 - [ ] Error analysis sheet with at least 15 categorised failures per prompt, including cause and proposed fix.
 - [ ] Screenshots or a short demo (about 3 minutes) showing one message processed by all three prompting approaches.
 
+
+## 9. Demo Video and Screenshots
+
+### Demo Video
+
+Project Demonstration – ClaimFast
+
+The demo video demonstrates the complete project workflow, including local LLM execution using Ollama, prompt comparison, structured JSON extraction, and experiment results.
+
+[▶ Watch ClaimFast Demo](../Screenshots/demo.mp4)
+
+### Project Screenshots
+
+#### Screenshot 01 – Project Execution
+![Screenshot 01](../Screenshots/01.png)
+
+#### Screenshot 02 – Ollama Model Configuration
+![Screenshot 02](../Screenshots/02.png)
+
+#### Screenshot 03 – Zero-Shot Prompt
+![Screenshot 03](../Screenshots/03.png)
+
+#### Screenshot 04 – Few-Shot Prompt (k=3)
+![Screenshot 04](../Screenshots/04.png)
+
+#### Screenshot 05 –  Few-Shot Prompt (k=5)
+
+![Screenshot 05](../Screenshots/05.png)
+
+#### Screenshot 06 – Few-Shot Prompt (k=8)
+![Screenshot 06](../Screenshots/06.png)
+
+#### Screenshot 07 – Chain-of-Thought Prompt
+![Screenshot 07](../Screenshots/07.png)
+
+#### Screenshot 08 - Structured JSON Output
+![Screenshot 08](../Screenshots/08.png)
+
+#### Screenshot 09 – Experiment Evaluation Results
+![Screenshot 09](../Screenshots/09.png)
+
+#### Screenshot 10 –Final Execution Evidence
+![Screenshot 10](../Screenshots/10.png)
+
+#### Screenshot 11 –CLASSIFICATION ACCURACY 
+![Screenshot 10](../Screenshots/fig1_classification_accuracy.png)
+
+#### Screenshot 12 –INJURY RECALL
+![Screenshot 10](../Screenshots/fig2_injury_recall.png)
+
+#### Screenshot 13 –TOKENS LATENCY
+![Screenshot 10](../Screenshots/fig3_tokens_latency.png)
+
+#### Screenshot 14 – ACCURANCY VS COST
+![Screenshot 10](../Screenshots/fig4_accuracy_vs_cost.png)
+
+#### Screenshot 15 – CONFUSION MATRIX
+![Screenshot 10](../Screenshots/fig5_confusion_matrix.png)
+
+#### Screenshot 16 –ERROR BREAKDOWN
+![Screenshot 10](../Screenshots/fig6_error_breakdown.png)
+
 ## 10. Important Evaluation Rules
 
 - Use the same model and temperature (0, if supported by the script) for all prompt strategies.

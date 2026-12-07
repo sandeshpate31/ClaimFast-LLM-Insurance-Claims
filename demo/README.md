@@ -154,22 +154,64 @@ The final report should calculate and present the actual metrics from `results.c
 
 ## 9. Demo Video and Screenshots
 
-### Demo Recording
+### Demo Video
 
-[Watch Demo Video](../Screenshots/demo.mp4)
+Project Demonstration – ClaimFast
 
-### Screenshots
+The demo video demonstrates the complete project workflow, including local LLM execution using Ollama, prompt comparison, structured JSON extraction, and experiment results.
 
-1. [Screenshot 01](../Screenshots/01.png)
-2. [Screenshot 02](../Screenshots/02.png)
-3. [Screenshot 03](../Screenshots/03.png)
-4. [Screenshot 04](../Screenshots/04.png)
-5. [Screenshot 05](../Screenshots/05.png)
-6. [Screenshot 06](../Screenshots/06.png)
-7. [Screenshot 07](../Screenshots/07.png)
-8. [Screenshot 08](../Screenshots/08.png)
-9. [Screenshot 09](../Screenshots/09.png)
-10. [Screenshot 10](../Screenshots/10.png)
+[▶ Watch ClaimFast Demo](../Screenshots/demo.mp4)
+
+### Project Screenshots
+
+#### Screenshot 01 – Project Execution
+![Screenshot 01](../Screenshots/01.png)
+
+#### Screenshot 02 – Ollama Model Configuration
+![Screenshot 02](../Screenshots/02.png)
+
+#### Screenshot 03 – Zero-Shot Prompt
+![Screenshot 03](../Screenshots/03.png)
+
+#### Screenshot 04 – Few-Shot Prompt (k=3)
+![Screenshot 04](../Screenshots/04.png)
+
+#### Screenshot 05 –  Few-Shot Prompt (k=5)
+
+![Screenshot 05](../Screenshots/05.png)
+
+#### Screenshot 06 – Few-Shot Prompt (k=8)
+![Screenshot 06](../Screenshots/06.png)
+
+#### Screenshot 07 – Chain-of-Thought Prompt
+![Screenshot 07](../Screenshots/07.png)
+
+#### Screenshot 08 - Structured JSON Output
+![Screenshot 08](../Screenshots/08.png)
+
+#### Screenshot 09 – Experiment Evaluation Results
+![Screenshot 09](../Screenshots/09.png)
+
+#### Screenshot 10 –Final Execution Evidence
+![Screenshot 10](../Screenshots/10.png)
+
+#### Screenshot 11 –CLASSIFICATION ACCURACY 
+![Screenshot 10](../Screenshots/fig1_classification_accuracy.png)
+
+#### Screenshot 12 –INJURY RECALL
+![Screenshot 10](../Screenshots/fig2_injury_recall.png)
+
+#### Screenshot 13 –TOKENS LATENCY
+![Screenshot 10](../Screenshots/fig3_tokens_latency.png)
+
+#### Screenshot 14 – ACCURANCY VS COST
+![Screenshot 10](../Screenshots/fig4_accuracy_vs_cost.png)
+
+#### Screenshot 15 – CONFUSION MATRIX
+![Screenshot 10](../Screenshots/fig5_confusion_matrix.png)
+
+#### Screenshot 16 –ERROR BREAKDOWN
+![Screenshot 10](../Screenshots/fig6_error_breakdown.png)
 
 **Suggested demo sequence:**
 
